@@ -1,6 +1,13 @@
 # ToolNest Free Tools
 
-111 free online calculators and AI tools. No sign-up needed.
+116 free online calculators and AI tools. No sign-up needed.
+
+## New tools (28 December 2026)
+- [Mercari Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/mercari-fee-calculator-how-much-does.html) — 10% seller fee incl. buyer-paid shipping, reverse price-to-keep
+- [Venmo Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/venmo-fee-calculator-instant-transfer.html) — instant transfer vs Goods & Services vs business fees
+- [Gravel Calculator](https://toolnestrafiq.blogspot.com/2026/12/gravel-calculator-how-many-tons-do-i.html) — how many tons, cubic yards, bags and truckloads you need
+- [Tile Calculator](https://toolnestrafiq.blogspot.com/2026/12/tile-calculator-how-many-tiles-do-i-need.html) — tiles and boxes with grout and waste allowance
+- [Depop Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/depop-fee-calculator-how-much-does.html) — US/UK/AU processing, boosted sale and country fees
 
 ## New tools (27 December 2026)
 - [Stripe Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/stripe-fee-calculator-29-plus-30-cents.html) — 2.9% + 30 cents, reverse price-to-keep
