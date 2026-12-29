@@ -1,6 +1,15 @@
 # ToolNest Free Tools
 
-116 free online calculators and AI tools. No sign-up needed.
+123 free online calculators and AI tools. No sign-up needed.
+
+## New tools (29 December 2026)
+- [Lemon Squeezy Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/lemon-squeezy-fee-calculator-how-much.html) — 5% + $0.50, shutdown 31 Mar 2027 deadline
+- [Flooring Calculator](https://toolnestrafiq.blogspot.com/2026/12/flooring-calculator-how-many-boxes-do-i.html) — boxes, waste and underlayment for any room
+- [Sod Calculator](https://toolnestrafiq.blogspot.com/2026/12/sod-calculator-how-many-pallets-and.html) — pallets, rolls and topsoil
+- [Deck Board Calculator](https://toolnestrafiq.blogspot.com/2026/12/deck-board-calculator-how-many-boards.html) — rows, stock length and screws
+- [Whatnot Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/whatnot-fee-calculator-how-much-does.html) — 8% Standard, tiered seller rates
+- [2027 Paycheck Calculator](https://toolnestrafiq.blogspot.com/2026/12/2027-paycheck-calculator-take-home-pay.html) — take-home pay after federal tax and FICA
+- [Minimum Wage by State 2027](https://toolnestrafiq.blogspot.com/2026/12/minimum-wage-by-state-2027-calculator.html) — all 50 states + DC rates
 
 ## New tools (28 December 2026)
 - [Mercari Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/mercari-fee-calculator-how-much-does.html) — 10% seller fee incl. buyer-paid shipping, reverse price-to-keep
