@@ -1,6 +1,13 @@
 # ToolNest Free Tools
 
-123 free online calculators and AI tools. No sign-up needed.
+128 free online calculators and AI tools. No sign-up needed.
+
+## New tools (30 December 2026)
+- [StockX Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/stockx-fee-calculator-how-much-does.html) — Verified/Live seller levels, processing and payout
+- [Wallpaper Calculator](https://toolnestrafiq.blogspot.com/2026/12/wallpaper-calculator-how-many-rolls-do.html) — strips, pattern repeat and rolls for any room
+- [Drywall Calculator](https://toolnestrafiq.blogspot.com/2026/12/drywall-calculator-how-many-sheets-do-i.html) — sheets in all 3 sizes, screws, tape and compound
+- [Paver Calculator](https://toolnestrafiq.blogspot.com/2026/12/paver-calculator-how-many-pavers-do-i.html) — pavers, base gravel, bedding sand and edging
+- [Grailed Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/grailed-fee-calculator-how-much-does.html) — 6% under $120, 9% at $120+, Label vs own shipping
 
 ## New tools (29 December 2026)
 - [Lemon Squeezy Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/lemon-squeezy-fee-calculator-how-much.html) — 5% + $0.50, shutdown 31 Mar 2027 deadline
