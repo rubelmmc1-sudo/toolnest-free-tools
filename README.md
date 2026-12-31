@@ -1,6 +1,13 @@
 # ToolNest Free Tools
 
-128 free online calculators and AI tools. No sign-up needed.
+133 free online calculators and AI tools. No sign-up needed.
+
+## New tools (31 December 2026)
+- [Fence Calculator](https://toolnestrafiq.blogspot.com/2026/12/fence-calculator-how-many-pickets-do-i.html) — pickets, posts and rails with gap and waste
+- [Roofing Calculator](https://toolnestrafiq.blogspot.com/2026/12/roofing-calculator-how-many-bundles-of.html) — shingle bundles, squares, pitch and waste
+- [Brick Calculator](https://toolnestrafiq.blogspot.com/2026/12/brick-calculator-how-many-bricks-do-i.html) — bricks for any wall, openings and mortar
+- [Vinted Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/vinted-fee-calculator-how-much-does.html) — seller keeps 100%, buyer fee usually 5% + $0.70
+- [Insulation Calculator](https://toolnestrafiq.blogspot.com/2026/12/insulation-calculator-how-many-rolls-do.html) — rolls, coverage and R-value thickness
 
 ## New tools (30 December 2026)
 - [StockX Fee Calculator](https://toolnestrafiq.blogspot.com/2026/12/stockx-fee-calculator-how-much-does.html) — Verified/Live seller levels, processing and payout
