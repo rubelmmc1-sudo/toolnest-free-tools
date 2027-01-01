@@ -1,6 +1,13 @@
 # ToolNest Free Tools
 
-133 free online calculators and AI tools. No sign-up needed.
+138 free online calculators and AI tools. No sign-up needed.
+
+## New tools (1 January 2027)
+- [Kickstarter Fee Calculator](https://toolnestrafiq.blogspot.com/2027/01/kickstarter-fee-calculator-how-much-does.html) — 5% platform + processing, micropledge rule, goal-to-net reverse
+- [GoFundMe Fee Calculator](https://toolnestrafiq.blogspot.com/2027/01/gofundme-fee-calculator-how-much-does.html) — no platform fee, transaction fee, personal vs nonprofit
+- [Bandcamp Fee Calculator](https://toolnestrafiq.blogspot.com/2027/01/bandcamp-fee-calculator-how-much-does.html) — digital/physical share, Bandcamp Friday, processor fees
+- [Redbubble Fee Calculator](https://toolnestrafiq.blogspot.com/2027/01/redbubble-fee-calculator-how-much-do.html) — markup, Standard/Premium/Pro tiers, plateau warning
+- [Amazon KDP Royalty Calculator](https://toolnestrafiq.blogspot.com/2027/01/amazon-kdp-royalty-calculator-how-much.html) — paperback/eBook royalty, printing cost, $9.99 cliff
 
 ## New tools (31 December 2026)
 - [Fence Calculator](https://toolnestrafiq.blogspot.com/2026/12/fence-calculator-how-many-pickets-do-i.html) — pickets, posts and rails with gap and waste
